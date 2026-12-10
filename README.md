@@ -1,5 +1,7 @@
 A starter kit for multi collaporating developers, AI first developemnt
 
+It was made as an experiment in oneStudio labs.
+
 # Folder Hierarchy
 
 ```
