@@ -2,6 +2,8 @@
 TASKS_DIR = `../specs`
 ```
 
+This project is being edited via Telegram bot.
+
 # Project Sources of Truth
 
 - **`../PRDs`** — Single source of truth for product business data
